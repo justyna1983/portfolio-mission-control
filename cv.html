@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Justyna Śmigaj — CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --ink:#0A0A0A;
+      --mid:#4A4A4A;
+      --light:#717171;
+      --teal:#0D9488;
+      --rule:#E5E5E5;
+      --bg:#FFFFFF;
+    }
+    html{font-size:10pt}
+    body{
+      background:var(--bg);
+      color:var(--ink);
+      font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+      line-height:1.5;
+      max-width:210mm;
+      margin:0 auto;
+      padding:14mm 16mm;
+    }
+
+    /* ── HEADER ── */
+    .cv-header{border-bottom:2.5px solid var(--ink);padding-bottom:10px;margin-bottom:14px}
+    .cv-name{font-size:22pt;font-weight:800;letter-spacing:-.03em;line-height:1;margin-bottom:4px}
+    .cv-title{font-size:10pt;font-weight:500;color:var(--teal);letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+    .cv-contacts{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:8.5pt;color:var(--mid)}
+    .cv-contacts a{color:var(--teal);text-decoration:none}
+
+    /* ── SECTIONS ── */
+    .section{margin-bottom:13px}
+    .section-title{font-size:7pt;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);border-bottom:1px solid var(--rule);padding-bottom:3px;margin-bottom:8px}
+
+    /* ── SUMMARY ── */
+    .summary{font-size:9pt;color:var(--mid);line-height:1.65;max-width:95%}
+
+    /* ── EXPERIENCE ── */
+    .job{margin-bottom:10px}
+    .job-header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:1px}
+    .job-title{font-size:9.5pt;font-weight:700;color:var(--ink)}
+    .job-date{font-size:8pt;color:var(--light);white-space:nowrap;font-weight:500}
+    .job-company{font-size:8.5pt;font-weight:600;color:var(--teal);margin-bottom:5px}
+    .job-bullets{padding-left:11px}
+    .job-bullets li{font-size:8.5pt;color:var(--mid);line-height:1.6;margin-bottom:2.5px;padding-left:2px}
+    .job-bullets li::marker{color:var(--teal)}
+
+    /* ── SKILLS ── */
+    .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
+    .skill-row{font-size:8.5pt;color:var(--mid);display:flex;gap:6px;align-items:baseline}
+    .skill-cat{font-weight:700;color:var(--ink);white-space:nowrap;min-width:110px}
+
+    /* ── EDUCATION ── */
+    .edu-item{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+    .edu-left{}
+    .edu-deg{font-size:8.5pt;font-weight:700;color:var(--ink)}
+    .edu-school{font-size:8pt;color:var(--teal);font-weight:500}
+    .edu-date{font-size:8pt;color:var(--light);white-space:nowrap;font-weight:500}
+    .edu-badge{display:inline-block;font-size:6.5pt;font-weight:700;letter-spacing:.08em;background:var(--teal);color:#fff;padding:1px 5px;margin-left:5px;vertical-align:middle;text-transform:uppercase;border-radius:2px}
+
+    /* ── CERTS ── */
+    .cert-list{display:flex;flex-wrap:wrap;gap:3px 16px}
+    .cert{font-size:8pt;color:var(--mid)}
+    .cert strong{color:var(--ink);font-weight:600}
+
+    /* ── PRINT ── */
+    @media print{
+      body{padding:10mm 13mm;max-width:100%}
+      a{color:var(--teal)!important}
+      @page{size:A4;margin:0}
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="cv-header">
+  <div class="cv-name">Justyna Śmigaj</div>
+  <div class="cv-title">GTM Lead &nbsp;·&nbsp; Product Marketing Manager &nbsp;·&nbsp; Strategic Partnerships</div>
+  <div class="cv-contacts">
+    <span>+48 534 812 257</span>
+    <a href="mailto:smigajjustyna@gmail.com">smigajjustyna@gmail.com</a>
+    <a href="https://linkedin.com/in/smigaj-justyna">linkedin.com/in/smigaj-justyna</a>
+    <a href="https://smigajjustyna.site">smigajjustyna.site</a>
+    <span>Poznań, Poland</span>
+  </div>
+</div>
+
+<!-- SUMMARY -->
+<div class="section">
+  <div class="section-title">Summary</div>
+  <p class="summary">GTM Lead and Product Marketing specialist with 10+ years turning complex, invisible products into commercially successful launches. Track record of migrating 3.6M+ users at 94% success rate, generating €59M+ in transaction volume, and building go-to-market strategies from zero across fintech, marketplace, and energy sectors. Equally strong in research, positioning, cross-functional execution, and partnership development. Ready to lead a GTM or Product Marketing function where ambitious strategy actually ships.</p>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="section">
+  <div class="section-title">Experience</div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="job-title">GTM &amp; Product Marketing Lead</div>
+      <div class="job-date">January 2022 – Present</div>
+    </div>
+    <div class="job-company">OLX Group — one of Europe's largest classifieds platforms (PL, RO, HU, UA, BG, PT)</div>
+    <ul class="job-bullets">
+      <li>Led end-to-end GTM for PayU payment migration — 1.5M users migrated, 94% success rate, -20% CS tickets; orchestrated 6M+ personalised communications across Email, Push &amp; in-app.</li>
+      <li>Designed zero-budget barter partnership with LegitApp (AI authentication) — 45%+ conversion rate (top quartile PL e-com), 460K+ messages sent, 26K authentications, 0 PLN cost.</li>
+      <li>Launched InPost courier integration on OLX — 1.25M listings activated, 25K+ transactions in 4 months through seller-first CRM onboarding strategy.</li>
+      <li>Rebuilt OLX rating &amp; review system across PL &amp; RO — 1.7M sellers migrated in 4 months; 94% of rated users earned 5 stars; -10% CS tickets post-launch.</li>
+      <li>Delivered Storytel co-marketing campaign — 600K promo codes distributed, 25% subscription retention, 1,200+ activations.</li>
+      <li>Founded Women@OLX community initiative — scaled to 111 members across 5 countries, 600+ event participants, 14 external partnerships, 12 structured programmes.</li>
+      <li>Led payments ecosystem GTM (Apple Pay, PayPo BNPL, cards) generating €59M+ in transaction volume and 46% YoY revenue growth.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="job-title">Product Manager</div>
+      <div class="job-date">January 2019 – January 2021</div>
+    </div>
+    <div class="job-company">EWE Polska · Elenger</div>
+    <ul class="job-bullets">
+      <li>Built complete GTM strategy for a residential solar energy product line from zero — positioning, competitive messaging, and customer acquisition frameworks establishing a new revenue vertical.</li>
+      <li>Launched strategic vendor partner programme securing 65 supplier partnerships in year one through structured onboarding and channel enablement.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="job-title">Innovation &amp; Customer Journey Specialist</div>
+      <div class="job-date">January 2016 – January 2018</div>
+    </div>
+    <div class="job-company">Santander Bank Polska</div>
+    <ul class="job-bullets">
+      <li>Led CRM implementation and standardisation across 500+ branches, improving service efficiency and data consistency at national scale.</li>
+      <li>Drove 5% increase in digital engagement among younger demographics by redesigning onboarding flows and digital acquisition touchpoints.</li>
+      <li>Co-designed accessibility tools for visually impaired customers, improving financial inclusion and completion rates.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="section">
+  <div class="section-title">Skills &amp; Tools</div>
+  <div class="skills-grid">
+    <div class="skill-row"><span class="skill-cat">GTM Strategy</span><span>Product positioning, ICP definition, JTBD, launch playbooks, market entry (PL/RO), competitive intel, message testing</span></div>
+    <div class="skill-row"><span class="skill-cat">Growth &amp; Marketing</span><span>Campaign management, CRM (Braze), funnel optimisation, A/B testing, VoC, email, partner marketing, sales enablement</span></div>
+    <div class="skill-row"><span class="skill-cat">Analytics &amp; Data</span><span>Google Analytics, PostHog, Salesforce, Siren, data storytelling, OKR setting, performance tracking</span></div>
+    <div class="skill-row"><span class="skill-cat">AI &amp; Automation</span><span>Claude, n8n, Lovable, ChatGPT, Gemini, Midjourney, Replit, Vercel, AI prompting, workflow automation</span></div>
+    <div class="skill-row"><span class="skill-cat">UX &amp; Research</span><span>Figma, Dovetail, Miro, Smaply, Balsamiq, journey mapping, service blueprinting, workshop facilitation</span></div>
+    <div class="skill-row"><span class="skill-cat">Execution</span><span>Agile/Scrum, cross-functional leadership (20+ stakeholders), change management, Jira, Confluence, Linear, Notion</span></div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<div class="section">
+  <div class="section-title">Education</div>
+  <div class="edu-item">
+    <div class="edu-left">
+      <div class="edu-deg">Postgraduate Diploma — Internet Marketing <span class="edu-badge">Ongoing</span></div>
+      <div class="edu-school">WSB Merito, Poznań</div>
+    </div>
+    <div class="edu-date">2025 – 2026</div>
+  </div>
+  <div class="edu-item">
+    <div class="edu-left">
+      <div class="edu-deg">Postgraduate Diploma — Strategic Change Management</div>
+      <div class="edu-school">WSB Merito, Poznań</div>
+    </div>
+    <div class="edu-date">2024 – 2025</div>
+  </div>
+  <div class="edu-item">
+    <div class="edu-left">
+      <div class="edu-deg">Master's Degree — Creative Management (UX)</div>
+      <div class="edu-school">Collegium Da Vinci, Poznań</div>
+    </div>
+    <div class="edu-date">2022 – 2024</div>
+  </div>
+  <div class="edu-item">
+    <div class="edu-left">
+      <div class="edu-deg">Bachelor's Degree — Creative Management</div>
+      <div class="edu-school">Collegium Da Vinci, Poznań</div>
+    </div>
+    <div class="edu-date">2019 – 2022</div>
+  </div>
+</div>
+
+<!-- CERTIFICATIONS -->
+<div class="section">
+  <div class="section-title">Certifications</div>
+  <div class="cert-list">
+    <span class="cert"><strong>Generative AI Products</strong> · Udacity · 2025</span>
+    <span class="cert"><strong>Agile Business Analysis Foundation</strong> · APMG · 2022</span>
+    <span class="cert"><strong>Product Growth</strong> · Udacity · 2022</span>
+    <span class="cert"><strong>Product Manager</strong> · Udacity · 2021</span>
+  </div>
+</div>
+
+<div style="margin-top:16px;padding-top:8px;border-top:1px solid var(--rule);font-size:7.5pt;color:var(--light);text-align:center">
+  <a href="https://smigajjustyna.site" style="color:var(--teal)">smigajjustyna.site</a> &nbsp;·&nbsp; Portfolio with case studies available on request
+</div>
+
+</body>
+</html>
